@@ -13,7 +13,7 @@ O MPS.BR surgiu no Brasil como uma resposta à necessidade de melhorar a competi
 O MPS.BR foi inspirado em modelos internacionais como o CMMI, que é amplamente utilizado para melhoria de processos. No entanto, ele foi adaptado para ser mais simples e viável no contexto brasileiro. Essa inspiração garante que o modelo mantenha padrões de qualidade reconhecidos globalmente. Ao mesmo tempo, sua adaptação facilita a implementação pelas empresas locais.
 
 
-2 - Objetivos do MPS.BR
+## 2 - Objetivos do MPS.BR
 2.1 - Melhorar a qualidade de software
 
 Um dos principais objetivos do MPS.BR é garantir a melhoria da qualidade dos softwares desenvolvidos pelas empresas. Isso envolve a adoção de processos mais organizados e controlados, reduzindo falhas e inconsistências. Com isso, os produtos se tornam mais confiáveis e eficientes. A qualidade elevada também aumenta a satisfação dos clientes.
@@ -31,7 +31,7 @@ O MPS.BR ajuda a reduzir custos e riscos ao evitar erros durante o desenvolvimen
 Outro objetivo importante é tornar as empresas mais competitivas no mercado. Com processos mais maduros, elas conseguem oferecer produtos de maior qualidade. Isso atrai novos clientes e oportunidades de negócio. Dessa forma, as empresas conseguem se destacar tanto no mercado nacional quanto internacional.
 
 
-3 - Organização responsável
+## 3 - Organização responsável
 3.1 - SOFTEX
 
 O MPS.BR é coordenado pela SOFTEX, que é responsável por promover a qualidade no setor de software no Brasil. A SOFTEX organiza o programa, define diretrizes e apoia sua implementação. Ela também oferece capacitação para profissionais e empresas. Seu papel é essencial para o sucesso do modelo.
@@ -40,7 +40,7 @@ O MPS.BR é coordenado pela SOFTEX, que é responsável por promover a qualidade
 
 O programa conta com o apoio de diversas instituições, incluindo universidades, centros de pesquisa e órgãos governamentais. Essa colaboração amplia a credibilidade do MPS.BR. Além disso, contribui para a disseminação das boas práticas. Essa parceria fortalece o desenvolvimento tecnológico no país.
 
-4 - Modelos do MPS.BR
+## 4 - Modelos do MPS.BR
 4.1 - MR-MPS-SW (Software)
 
 O MR-MPS-SW é o modelo voltado para o desenvolvimento de software, sendo o mais utilizado pelas empresas. Ele define práticas que ajudam a melhorar a gestão de projetos e a qualidade dos produtos. Com sua aplicação, é possível reduzir erros e aumentar a eficiência. Isso resulta em sistemas mais confiáveis.
@@ -53,7 +53,7 @@ O MR-MPS-SV é direcionado para a área de serviços de TI, incluindo suporte e 
 
 O MR-MPS-RH é focado na gestão de pessoas dentro das organizações. Ele aborda a capacitação e desenvolvimento dos profissionais. Isso garante que as equipes estejam preparadas para executar suas funções. Como resultado, há maior eficiência e qualidade nos processos.
 
-5 - Níveis de maturidade
+## 5 - Níveis de maturidade
 5.1 - Nível G (Inicial)
 
 O nível G é o mais básico do MPS.BR e representa o início da organização dos processos. Nesse nível, a empresa começa a estruturar o gerenciamento de projetos. Isso inclui controle de prazos e requisitos. É o primeiro passo para a melhoria.
@@ -81,3 +81,4 @@ No nível B, a empresa utiliza métricas para gerenciar seus processos. Isso per
 5.7 - Nível A (Otimizado)
 
 O nível A é o mais alto e representa excelência nos processos. A empresa busca melhoria contínua com base em inovação. Os processos são altamente eficientes. Isso garante vantagem competitiva.
+
