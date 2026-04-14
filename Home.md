@@ -91,13 +91,6 @@ Os processos organizacionais são a base do MPS.BR e definem como as atividades 
 
 Cada processo possui um propósito específico que orienta sua aplicação. Isso ajuda a alinhar as atividades com os objetivos da empresa. Também facilita o entendimento. Assim, a implementação se torna mais clara.
 
-6.3 - Resultados esperados
-
-Os resultados esperados indicam o que deve ser alcançado com cada processo. Eles servem como critérios de avaliação. Isso permite medir o desempenho. Assim, a empresa identifica melhorias.
-
-6.4 - Práticas associadas
-
-As práticas associadas orientam como executar os processos. Elas funcionam como um guia prático. Isso facilita a aplicação no dia a dia. Assim, o modelo se torna mais eficiente.
 
 ## 7 - Avaliação MPS.BR
 7.1 - Processo de avaliação
@@ -141,5 +134,6 @@ O MPS.BR contribui para o crescimento do setor de tecnologia. Empresas mais prep
 9.3 - Incentivo à inovação
 
 O modelo incentiva melhorias constantes e inovação. Empresas buscam evoluir. Isso gera novas soluções. Impulsiona o desenvolvimento.
+
 
 
