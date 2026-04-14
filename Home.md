@@ -82,7 +82,20 @@ No nível B, a empresa utiliza métricas para gerenciar seus processos. Isso per
 
 O nível A é o mais alto e representa excelência nos processos. A empresa busca melhoria contínua com base em inovação. Os processos são altamente eficientes. Isso garante vantagem competitiva.
 
-## 6 - Estrutura do modelo
+6 - Estrutura do modelo
 6.1 - Processos organizacionais
 
 Os processos organizacionais são a base do MPS.BR e definem como as atividades devem ser executadas. Eles são organizados por áreas. Isso facilita a implementação. Além disso, melhora a organização interna.
+
+6.2 - Propósito dos processos
+
+Cada processo possui um propósito específico que orienta sua aplicação. Isso ajuda a alinhar as atividades com os objetivos da empresa. Também facilita o entendimento. Assim, a implementação se torna mais clara.
+
+6.3 - Resultados esperados
+
+Os resultados esperados indicam o que deve ser alcançado com cada processo. Eles servem como critérios de avaliação. Isso permite medir o desempenho. Assim, a empresa identifica melhorias.
+
+6.4 - Práticas associadas
+
+As práticas associadas orientam como executar os processos. Elas funcionam como um guia prático. Isso facilita a aplicação no dia a dia. Assim, o modelo se torna mais eficiente.
+
