@@ -29,3 +29,26 @@ O MPS.BR ajuda a reduzir custos e riscos ao evitar erros durante o desenvolvimen
 2.4 - Aumentar competitividade
 
 Outro objetivo importante é tornar as empresas mais competitivas no mercado. Com processos mais maduros, elas conseguem oferecer produtos de maior qualidade. Isso atrai novos clientes e oportunidades de negócio. Dessa forma, as empresas conseguem se destacar tanto no mercado nacional quanto internacional.
+
+
+3 - Organização responsável
+3.1 - SOFTEX
+
+O MPS.BR é coordenado pela SOFTEX, que é responsável por promover a qualidade no setor de software no Brasil. A SOFTEX organiza o programa, define diretrizes e apoia sua implementação. Ela também oferece capacitação para profissionais e empresas. Seu papel é essencial para o sucesso do modelo.
+
+3.2 - Apoio de instituições públicas e privadas
+
+O programa conta com o apoio de diversas instituições, incluindo universidades, centros de pesquisa e órgãos governamentais. Essa colaboração amplia a credibilidade do MPS.BR. Além disso, contribui para a disseminação das boas práticas. Essa parceria fortalece o desenvolvimento tecnológico no país.
+
+4 - Modelos do MPS.BR
+4.1 - MR-MPS-SW (Software)
+
+O MR-MPS-SW é o modelo voltado para o desenvolvimento de software, sendo o mais utilizado pelas empresas. Ele define práticas que ajudam a melhorar a gestão de projetos e a qualidade dos produtos. Com sua aplicação, é possível reduzir erros e aumentar a eficiência. Isso resulta em sistemas mais confiáveis.
+
+4.2 - MR-MPS-SV (Serviços)
+
+O MR-MPS-SV é direcionado para a área de serviços de TI, incluindo suporte e atendimento ao cliente. Ele busca melhorar a qualidade dos serviços prestados. Com processos bem definidos, as empresas conseguem atender melhor seus clientes. Isso aumenta a satisfação e fidelização.
+
+4.3 - MR-MPS-RH (Recursos Humanos)
+
+O MR-MPS-RH é focado na gestão de pessoas dentro das organizações. Ele aborda a capacitação e desenvolvimento dos profissionais. Isso garante que as equipes estejam preparadas para executar suas funções. Como resultado, há maior eficiência e qualidade nos processos.
